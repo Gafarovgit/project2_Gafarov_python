@@ -6,7 +6,7 @@ authors = ["Student <student@example.com>"]
 readme = "README.md"
 
 packages = [
-    { include = "src" },
+    { include = "primitive_db", from = "src" },
 ]
 
 [tool.poetry.dependencies]
@@ -19,7 +19,7 @@ ruff = "^0.1.0"
 pytest = "^7.0.0"
 
 [tool.poetry.scripts]
-project = "src.primitive_db.main:main"
+project = "primitive_db.main:main"
 
 [build-system]
 requires = ["poetry-core"]
