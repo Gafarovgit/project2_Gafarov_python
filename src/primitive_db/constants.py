@@ -32,8 +32,8 @@ SQL_KEYWORDS = {
 ERROR_MESSAGES = {
     "table_exists": 'Таблица "{table}" уже существует.',
     "table_not_exists": 'Таблица "{table}" не существует.',
-    "invalid_type": 'Неподдерживаемый тип данных: {type}. Доступные типы: {supported}',
-    "invalid_column": 'Некорректный формат столбца: {column}',
+    "invalid_type": "Неподдерживаемый тип данных: {type}. Доступные типы: {supported}",
+    "invalid_column": "Некорректный формат столбца: {column}",
     "invalid_command": "Некорректная команда",
     "syntax_error": "Синтаксическая ошибка в команде",
     "value_count_mismatch": "Количество значений не соответствует количеству столбцов",
