@@ -36,4 +36,7 @@ Thumbs.db
 # Test files
 .pytest_cache/
 .coverage
-htmlcov/
+htmlcov/demo.cast
+*.cast
+demo.cast
+*.cast
